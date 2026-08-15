@@ -1,0 +1,45 @@
+# Shared editor defaults for indentation, whitespace, and line endings.
+# Keep .editorconfig in sync with the defaults block below.
+
+[defaults]
+indent_style = "space"
+indent_size = 2
+end_of_line = "lf"
+charset = "utf-8"
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[languages.python]
+indent_style = "space"
+indent_size = 4
+max_line_length = 88
+trim_trailing_whitespace = true
+
+[languages.go]
+indent_style = "tab"
+indent_size = 4
+trim_trailing_whitespace = true
+
+[languages.yaml]
+indent_style = "space"
+indent_size = 2
+trim_trailing_whitespace = true
+
+[languages.markdown]
+indent_style = "space"
+indent_size = 2
+trim_trailing_whitespace = false
+
+[languages.nginx]
+indent_style = "space"
+indent_size = 4
+trim_trailing_whitespace = true
+
+[files.makefile]
+indent_style = "tab"
+indent_size = 4
+
+[files.nginx_conf]
+indent_style = "space"
+indent_size = 4
+trim_trailing_whitespace = true
